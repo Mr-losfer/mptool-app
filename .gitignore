@@ -46,3 +46,8 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# 本地构建产物
+/build/
+/android/build/
+/android/.gradle/
