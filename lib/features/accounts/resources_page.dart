@@ -3,6 +3,7 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 
 import '../../core/l10n/strings.dart';
 import '../../core/media_preview_page.dart';
@@ -517,7 +518,7 @@ class _ResourcesPageState extends ConsumerState<ResourcesPage> {
               child: AppButton(
                 label: t('前往开通会员'),
                 icon: Icons.workspace_premium_outlined,
-                onPressed: () => Navigator.of(context).pop(),
+                onPressed: () => context.go('/mine'),
               ),
             ),
         ],

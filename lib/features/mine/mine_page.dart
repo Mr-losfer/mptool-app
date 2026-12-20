@@ -724,7 +724,6 @@ class _MinePageState extends ConsumerState<MinePage> {
           const Divider(height: 1),
           InfoRow(label: '账号角色', value: role),
           const Divider(height: 1),
-          InfoRow(label: '当前版本', value: 'v$_version'),
           const SizedBox(height: 6),
           Wrap(
             spacing: 8,

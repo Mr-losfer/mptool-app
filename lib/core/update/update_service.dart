@@ -87,15 +87,15 @@ class UpdateService {
   Future<UpdateInfo?> fetchLatest() async {
     final dio = Dio(
       BaseOptions(
-        connectTimeout: const Duration(seconds: 12),
-        receiveTimeout: const Duration(seconds: 20),
+        connectTimeout: const Duration(seconds: 7),
+        receiveTimeout: const Duration(seconds: 15),
         validateStatus: (_) => true,
         headers: {'Accept': 'application/vnd.github+json', 'User-Agent': 'LS-Material-Assistant'},
       ),
     );
     final candidates = <String>[
       _api,
-      '${AppConfig.proxyPrefix}$_api',
+      '${AppConfig.apiProxyPrefix}$_api',
     ];
     dynamic lastErr;
     for (final url in candidates) {

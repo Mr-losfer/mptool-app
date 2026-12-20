@@ -178,7 +178,6 @@ class _AccountsPageState extends ConsumerState<AccountsPage> {
   }
 
   Widget _header(AppStrings t, WxAccountsData? data, {required Future<void> Function() onRefresh}) {
-    final me = ref.watch(meProvider).value;
     return Column(
       children: [
         Padding(
@@ -213,14 +212,6 @@ class _AccountsPageState extends ConsumerState<AccountsPage> {
                 onPressed: _openAdd,
               ),
             ),
-            if (me != null && me.user.isSuper) ...[
-              const SizedBox(width: 10),
-              AppButton(
-                label: t('查看全部公众号'),
-                kind: AppButtonKind.outline,
-                onPressed: () => context.go('/admin'),
-              ),
-            ],
           ],
         ),
         if (data != null) ...[
